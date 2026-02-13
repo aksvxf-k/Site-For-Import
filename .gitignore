@@ -1,0 +1,19 @@
+# Игнорировать всю папку tmp
+tmp/
+*/tmp/
+tmp/*
+
+# Игнорировать файлы, заканчивающиеся на _old и _backup
+*_old
+*_backup
+*_old.*
+*_backup.*
+
+# Системные файлы Windows и macOS
+Thumbs.db
+.DS_Store
+
+# Можно добавить и другие временные файлы
+*.log
+*.tmp
+*.swp
